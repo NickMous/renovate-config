@@ -6,6 +6,7 @@ Shared [Renovate](https://docs.renovatebot.com/) preset for my repositories.
 - minor and patch updates in one combined PR per repo (`group:allNonMajor`)
 - every major update in its own PR, as do security fixes
 - nothing under `.ddev/` (DDEV add-on files are generated)
+- PHP runtime image updates in a PR of their own
 
 Use it in a repo's `renovate.json`:
 
