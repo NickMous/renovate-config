@@ -39,6 +39,18 @@
         "major"
       ],
       "dependencyDashboardApproval": true
+    },
+    {
+      "description": "Deployment kit bumps can change infrastructure (kit v0.2 moved Postgres 16 -> 18): own PR, approved in the Dependency Dashboard, and read the kit's release notes and docs first",
+      "matchPackageNames": [
+        "NickMous/*-k8s-deployment-kit"
+      ],
+      "matchUpdateTypes": [
+        "major",
+        "minor"
+      ],
+      "groupName": "deployment kit",
+      "dependencyDashboardApproval": true
     }
   ]
 }
