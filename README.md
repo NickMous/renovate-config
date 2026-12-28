@@ -3,7 +3,7 @@
 Shared [Renovate](https://docs.renovatebot.com/) preset for my repositories.
 
 - `config:recommended` as the base
-- minor and patch updates in one combined PR per repo (`group:allNonMajor`)
+- minor and patch updates in one combined PR per repo (`group:allNonMajor`), created and updated on Monday morning only; tick its checkbox in the Dependency Dashboard to update it sooner
 - every major update in its own PR, as do security fixes
 - nothing under `.ddev/` (DDEV add-on files are generated)
 - PHP runtime image updates in a PR of their own
